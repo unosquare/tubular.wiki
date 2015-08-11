@@ -9,3 +9,25 @@ If you want to add a placeholder when the _tbGrid_ is empty you can add this row
     <td class="bg-warning" colspan="{{$parent.$component.visibleColumns()}}"><b>No records found</b></td>
 </tr>
 ```
+
+This template used to be _tbEmptyGrid_ but It was removed in order to reduce Tubular footprint.
+
+## Add Grouped row
+
+Previous to add this markup you need to setup your rowset with grouping like this:
+
+```html
+<tb-row-set ng-repeat="(groupKey, rowGroup) in $parent.$component.rows | groupBy: $parent.$component.groupBy">
+```
+
+The groupBy filter is using [a8m/angular-filter](https://github.com/a8m/angular-filter). Inside the _tbRowSet_ you can add your group row band.
+
+```html
+<tb-row-template>
+    <td class="row-group" colspan="{{$parent.$component.visibleColumns()}}">
+        {{groupKey}} - Count {{rowGroup.length}}
+    </td>
+</tb-row-template>
+```
+
+This tempkate used to be _tbRowGroupHeader_
