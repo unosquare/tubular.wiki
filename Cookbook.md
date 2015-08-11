@@ -6,7 +6,7 @@ If you want to add a placeholder when the _tbGrid_ is empty you can add this row
 
 ```html
 <tb-row-template ng-show="$parent.$component.isEmpty">
-    <tb-cell-template class="bg-warning" colspan="{{$parent.$component.visibleColumns()}}">
+    <tb-cell-template class="bg-warning" colspan="{{$component.visibleColumns()}}">
         <b>No records found</b>
     </tb-cell-template>
 </tb-row-template>
