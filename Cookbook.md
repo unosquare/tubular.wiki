@@ -26,9 +26,9 @@ The groupBy filter is using [a8m/angular-filter](https://github.com/a8m/angular-
 
 ```html
 <tb-row-template>
-    <td class="row-group" colspan="{{$parent.$component.visibleColumns()}}">
+    <tb-cell-template class="row-group" colspan="{{$component.visibleColumns()}}">
         {{groupKey}} - Count {{rowGroup.length}}
-    </td>
+    </tb-cell-template>
 </tb-row-template>
 ```
 
