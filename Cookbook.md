@@ -31,5 +31,3 @@ The groupBy filter is using [a8m/angular-filter](https://github.com/a8m/angular-
     </tb-cell-template>
 </tb-row-template>
 ```
-
-This tempkate used to be _tbRowGroupHeader_
