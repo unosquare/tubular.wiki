@@ -37,9 +37,8 @@ The groupBy filter is using [a8m/angular-filter](https://github.com/a8m/angular-
 Tubular prior v1.0.4 contain a HTTP Cache enabled by default, by user's suggestion this behaviour change. If you want to setup the cache on, include the following Angular's run block in your initial module
 
 ```javascript
-run([
-        'tubularHttp', function (tubularHttp) {
+run(['tubularHttp', function (tubularHttp) {
             tubularHttp.useCache = true;
         }
-    ]);
+]);
 ```
